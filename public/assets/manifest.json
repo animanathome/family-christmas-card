@@ -1,0 +1,859 @@
+{
+  "version": 1,
+  "byRef": {
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows.png": "1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows_b49058cbd0",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out.png": "1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out_58b93300eb",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room.webp": "1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room_233a7a4d17",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean.png": "1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean_f097e7895c",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean.png": "1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean_195b7dd73f",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet.png": "1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet_f889494aa5",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin.png": "1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin_7103951859",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn.png": "1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn_b916a309fd",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum.png": "1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum_9a12131f91",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone.png": "1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone_57c1ffa7f5",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts.png": "1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts_57a3b6bc84",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani.png": "1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani_ab9d90743a",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre.png": "1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre_6edda4f052",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer.png": "1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer_db277b0b11",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka.png": "1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka_6f762ad749",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu.png": "1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu_9fbf6f0565",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7.mp4": "1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7_9793ff7628",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8.mp4": "1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8_11cf61e246",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre.mp4": "1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre_84038165bc",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing.mp4": "1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing_1cf0b76c3e",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani.mp4": "1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani_29a6c5e83c",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4.mp4": "1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4_baa45f8d06",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo.mp4": "1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo_17696caf5a",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing.mp4": "1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing_dcfd7e4203",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress.mp4": "1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress_8b270e880e",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress.mp4": "1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress_3f47810737",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress.mp4": "1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress_a022d1d6fd",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing.wav": "1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing_8356d6263f",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu.wav": "1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu_7f51aa5ad5",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre.wav": "1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre_ca4ffc83a1",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani.wav": "1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani_7463fec22d",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo.wav": "1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo_d680695c4a",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1.wav": "1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1_4f627c8636",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2.wav": "1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2_7d8db28d73",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl.wav": "1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl_846a4a996e",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum.wav": "1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum_9e7ac2b82d",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn.wav": "1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn_5f1e591a03",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet.wav": "1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet_201d387cd6",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin.wav": "1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin_6d2b57f928",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone.wav": "1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone_50fde07789",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1.wav": "1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1_807d6fd46a",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2.wav": "1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2_220b3d5b00",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3.wav": "1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3_c94c144248",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1.wav": "1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1_2bd5ba594a",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2.wav": "1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2_f4e4ed7e68",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3.wav": "1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3_505b853550",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl.png": "1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl_0c0b4f9998",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top.png": "1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top_26c30861d9",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2.png": "1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2_11518719a7",
+    "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2.png": "1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2_a0b807741a"
+  },
+  "byKey": {
+    "1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows_b49058cbd0": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows.png",
+      "key": "1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows_b49058cbd0",
+      "relativePath": "assets/textures/1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows_b49058cbd0.png",
+      "kind": "image",
+      "byteLength": 1787499
+    },
+    "1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out_58b93300eb": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out.png",
+      "key": "1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out_58b93300eb",
+      "relativePath": "assets/textures/1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out_58b93300eb.png",
+      "kind": "image",
+      "byteLength": 1507488
+    },
+    "1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room_233a7a4d17": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room.webp",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room.webp",
+      "key": "1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room_233a7a4d17",
+      "relativePath": "assets/textures/1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room_233a7a4d17.webp",
+      "kind": "image",
+      "byteLength": 250442
+    },
+    "1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean_f097e7895c": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean.png",
+      "key": "1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean_f097e7895c",
+      "relativePath": "assets/textures/1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean_f097e7895c.png",
+      "kind": "image",
+      "byteLength": 392806
+    },
+    "1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean_195b7dd73f": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean.png",
+      "key": "1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean_195b7dd73f",
+      "relativePath": "assets/textures/1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean_195b7dd73f.png",
+      "kind": "image",
+      "byteLength": 365307
+    },
+    "1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet_f889494aa5": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet.png",
+      "key": "1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet_f889494aa5",
+      "relativePath": "assets/textures/1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet_f889494aa5.png",
+      "kind": "image",
+      "byteLength": 10532
+    },
+    "1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin_7103951859": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin.png",
+      "key": "1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin_7103951859",
+      "relativePath": "assets/textures/1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin_7103951859.png",
+      "kind": "image",
+      "byteLength": 9357
+    },
+    "1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn_b916a309fd": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn.png",
+      "key": "1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn_b916a309fd",
+      "relativePath": "assets/textures/1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn_b916a309fd.png",
+      "kind": "image",
+      "byteLength": 12080
+    },
+    "1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum_9a12131f91": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum.png",
+      "key": "1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum_9a12131f91",
+      "relativePath": "assets/textures/1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum_9a12131f91.png",
+      "kind": "image",
+      "byteLength": 10605
+    },
+    "1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone_57c1ffa7f5": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone.png",
+      "key": "1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone_57c1ffa7f5",
+      "relativePath": "assets/textures/1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone_57c1ffa7f5.png",
+      "kind": "image",
+      "byteLength": 13052
+    },
+    "1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts_57a3b6bc84": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts.png",
+      "key": "1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts_57a3b6bc84",
+      "relativePath": "assets/textures/1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts_57a3b6bc84.png",
+      "kind": "image",
+      "byteLength": 76216
+    },
+    "1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani_ab9d90743a": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani.png",
+      "key": "1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani_ab9d90743a",
+      "relativePath": "assets/textures/1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani_ab9d90743a.png",
+      "kind": "image",
+      "byteLength": 96981
+    },
+    "1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre_6edda4f052": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre.png",
+      "key": "1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre_6edda4f052",
+      "relativePath": "assets/textures/1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre_6edda4f052.png",
+      "kind": "image",
+      "byteLength": 117380
+    },
+    "1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer_db277b0b11": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer.png",
+      "key": "1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer_db277b0b11",
+      "relativePath": "assets/textures/1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer_db277b0b11.png",
+      "kind": "image",
+      "byteLength": 68774
+    },
+    "1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka_6f762ad749": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka.png",
+      "key": "1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka_6f762ad749",
+      "relativePath": "assets/textures/1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka_6f762ad749.png",
+      "kind": "image",
+      "byteLength": 25385
+    },
+    "1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu_9fbf6f0565": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu.png",
+      "key": "1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu_9fbf6f0565",
+      "relativePath": "assets/textures/1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu_9fbf6f0565.png",
+      "kind": "image",
+      "byteLength": 146431
+    },
+    "1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7_9793ff7628": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7.mp4",
+      "key": "1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7_9793ff7628",
+      "relativePath": "assets/binary/1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7_9793ff7628.mp4",
+      "kind": "binary",
+      "byteLength": 2048708
+    },
+    "1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8_11cf61e246": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8.mp4",
+      "key": "1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8_11cf61e246",
+      "relativePath": "assets/binary/1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8_11cf61e246.mp4",
+      "kind": "binary",
+      "byteLength": 2448303
+    },
+    "1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre_84038165bc": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre.mp4",
+      "key": "1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre_84038165bc",
+      "relativePath": "assets/binary/1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre_84038165bc.mp4",
+      "kind": "binary",
+      "byteLength": 1759839
+    },
+    "1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing_1cf0b76c3e": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing.mp4",
+      "key": "1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing_1cf0b76c3e",
+      "relativePath": "assets/binary/1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing_1cf0b76c3e.mp4",
+      "kind": "binary",
+      "byteLength": 2082542
+    },
+    "1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani_29a6c5e83c": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani.mp4",
+      "key": "1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani_29a6c5e83c",
+      "relativePath": "assets/binary/1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani_29a6c5e83c.mp4",
+      "kind": "binary",
+      "byteLength": 1190698
+    },
+    "1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4_baa45f8d06": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4.mp4",
+      "key": "1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4_baa45f8d06",
+      "relativePath": "assets/binary/1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4_baa45f8d06.mp4",
+      "kind": "binary",
+      "byteLength": 1438070
+    },
+    "1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo_17696caf5a": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo.mp4",
+      "key": "1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo_17696caf5a",
+      "relativePath": "assets/binary/1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo_17696caf5a.mp4",
+      "kind": "binary",
+      "byteLength": 1017417
+    },
+    "1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing_dcfd7e4203": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing.mp4",
+      "key": "1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing_dcfd7e4203",
+      "relativePath": "assets/binary/1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing_dcfd7e4203.mp4",
+      "kind": "binary",
+      "byteLength": 1743945
+    },
+    "1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress_8b270e880e": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress.mp4",
+      "key": "1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress_8b270e880e",
+      "relativePath": "assets/binary/1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress_8b270e880e.mp4",
+      "kind": "binary",
+      "byteLength": 530193
+    },
+    "1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress_3f47810737": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress.mp4",
+      "key": "1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress_3f47810737",
+      "relativePath": "assets/binary/1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress_3f47810737.mp4",
+      "kind": "binary",
+      "byteLength": 311505
+    },
+    "1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress_a022d1d6fd": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress.mp4",
+      "key": "1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress_a022d1d6fd",
+      "relativePath": "assets/binary/1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress_a022d1d6fd.mp4",
+      "kind": "binary",
+      "byteLength": 250102
+    },
+    "1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing_8356d6263f": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing.wav",
+      "key": "1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing_8356d6263f",
+      "relativePath": "assets/audio/1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing_8356d6263f.wav",
+      "kind": "audio",
+      "byteLength": 2309314
+    },
+    "1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu_7f51aa5ad5": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu.wav",
+      "key": "1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu_7f51aa5ad5",
+      "relativePath": "assets/audio/1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu_7f51aa5ad5.wav",
+      "kind": "audio",
+      "byteLength": 1154662
+    },
+    "1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre_ca4ffc83a1": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre.wav",
+      "key": "1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre_ca4ffc83a1",
+      "relativePath": "assets/audio/1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre_ca4ffc83a1.wav",
+      "kind": "audio",
+      "byteLength": 1154662
+    },
+    "1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani_7463fec22d": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani.wav",
+      "key": "1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani_7463fec22d",
+      "relativePath": "assets/audio/1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani_7463fec22d.wav",
+      "kind": "audio",
+      "byteLength": 1154662
+    },
+    "1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo_d680695c4a": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo.wav",
+      "key": "1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo_d680695c4a",
+      "relativePath": "assets/audio/1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo_d680695c4a.wav",
+      "kind": "audio",
+      "byteLength": 1154662
+    },
+    "1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1_4f627c8636": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1.wav",
+      "key": "1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1_4f627c8636",
+      "relativePath": "assets/audio/1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1_4f627c8636.wav",
+      "kind": "audio",
+      "byteLength": 101508
+    },
+    "1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2_7d8db28d73": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2.wav",
+      "key": "1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2_7d8db28d73",
+      "relativePath": "assets/audio/1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2_7d8db28d73.wav",
+      "kind": "audio",
+      "byteLength": 101508
+    },
+    "1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl_846a4a996e": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl.wav",
+      "key": "1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl_846a4a996e",
+      "relativePath": "assets/audio/1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl_846a4a996e.wav",
+      "kind": "audio",
+      "byteLength": 326418
+    },
+    "1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum_9e7ac2b82d": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum.wav",
+      "key": "1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum_9e7ac2b82d",
+      "relativePath": "assets/audio/1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum_9e7ac2b82d.wav",
+      "kind": "audio",
+      "byteLength": 130580
+    },
+    "1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn_5f1e591a03": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn.wav",
+      "key": "1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn_5f1e591a03",
+      "relativePath": "assets/audio/1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn_5f1e591a03.wav",
+      "kind": "audio",
+      "byteLength": 119996
+    },
+    "1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet_201d387cd6": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet.wav",
+      "key": "1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet_201d387cd6",
+      "relativePath": "assets/audio/1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet_201d387cd6.wav",
+      "kind": "audio",
+      "byteLength": 52082
+    },
+    "1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin_6d2b57f928": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin.wav",
+      "key": "1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin_6d2b57f928",
+      "relativePath": "assets/audio/1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin_6d2b57f928.wav",
+      "kind": "audio",
+      "byteLength": 130580
+    },
+    "1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone_50fde07789": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone.wav",
+      "key": "1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone_50fde07789",
+      "relativePath": "assets/audio/1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone_50fde07789.wav",
+      "kind": "audio",
+      "byteLength": 130580
+    },
+    "1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1_807d6fd46a": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1.wav",
+      "key": "1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1_807d6fd46a",
+      "relativePath": "assets/audio/1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1_807d6fd46a.wav",
+      "kind": "audio",
+      "byteLength": 26504
+    },
+    "1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2_220b3d5b00": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2.wav",
+      "key": "1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2_220b3d5b00",
+      "relativePath": "assets/audio/1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2_220b3d5b00.wav",
+      "kind": "audio",
+      "byteLength": 30032
+    },
+    "1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3_c94c144248": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3.wav",
+      "key": "1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3_c94c144248",
+      "relativePath": "assets/audio/1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3_c94c144248.wav",
+      "kind": "audio",
+      "byteLength": 23670
+    },
+    "1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1_2bd5ba594a": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1.wav",
+      "key": "1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1_2bd5ba594a",
+      "relativePath": "assets/audio/1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1_2bd5ba594a.wav",
+      "kind": "audio",
+      "byteLength": 37088
+    },
+    "1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2_f4e4ed7e68": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2.wav",
+      "key": "1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2_f4e4ed7e68",
+      "relativePath": "assets/audio/1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2_f4e4ed7e68.wav",
+      "kind": "audio",
+      "byteLength": 37088
+    },
+    "1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3_505b853550": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3.wav",
+      "key": "1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3_505b853550",
+      "relativePath": "assets/audio/1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3_505b853550.wav",
+      "kind": "audio",
+      "byteLength": 37088
+    },
+    "1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl_0c0b4f9998": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl.png",
+      "key": "1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl_0c0b4f9998",
+      "relativePath": "assets/textures/1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl_0c0b4f9998.png",
+      "kind": "image",
+      "byteLength": 454184
+    },
+    "1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top_26c30861d9": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top.png",
+      "key": "1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top_26c30861d9",
+      "relativePath": "assets/textures/1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top_26c30861d9.png",
+      "kind": "image",
+      "byteLength": 447916
+    },
+    "1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2_11518719a7": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2.png",
+      "key": "1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2_11518719a7",
+      "relativePath": "assets/textures/1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2_11518719a7.png",
+      "kind": "image",
+      "byteLength": 17396
+    },
+    "1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2_a0b807741a": {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2.png",
+      "key": "1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2_a0b807741a",
+      "relativePath": "assets/textures/1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2_a0b807741a.png",
+      "kind": "image",
+      "byteLength": 8937
+    }
+  },
+  "entries": [
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows.png",
+      "key": "1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows_b49058cbd0",
+      "relativePath": "assets/textures/1797475722282-jo7vbp4dowa-1797373278989-bigxlateks9-garden-behind-windows_b49058cbd0.png",
+      "kind": "image",
+      "byteLength": 1787499
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out.png",
+      "key": "1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out_58b93300eb",
+      "relativePath": "assets/textures/1797475725497-ex02fb0jgt7-1797372890052-xd1s8hqbmkl-room-window-glass-cut-out_58b93300eb.png",
+      "kind": "image",
+      "byteLength": 1507488
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room.webp",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room.webp",
+      "key": "1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room_233a7a4d17",
+      "relativePath": "assets/textures/1797475791164-6qaz1zxoagj-1797469860672-4dxercz21o5-room_233a7a4d17.webp",
+      "kind": "image",
+      "byteLength": 250442
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean.png",
+      "key": "1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean_f097e7895c",
+      "relativePath": "assets/textures/1797475865345-iko9rzfa9qo-1797372811239-peyzkp8k2vb-layer02_clean_f097e7895c.png",
+      "kind": "image",
+      "byteLength": 392806
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean.png",
+      "key": "1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean_195b7dd73f",
+      "relativePath": "assets/textures/1797475725553-xkc280cs6it-1797372811625-9hzuiikz1ib-layer03_clean_195b7dd73f.png",
+      "kind": "image",
+      "byteLength": 365307
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet.png",
+      "key": "1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet_f889494aa5",
+      "relativePath": "assets/textures/1797475711504-0huxbk47mssu-1797354901210-kx5xk4x2jt-Opening-scene-layer-04-Ornament-trumpet_f889494aa5.png",
+      "kind": "image",
+      "byteLength": 10532
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin.png",
+      "key": "1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin_7103951859",
+      "relativePath": "assets/textures/1797475724898-vig78noje7b-1797354901443-mnsooaw0g2i-Opening-scene-layer-05-Ornament-violin_7103951859.png",
+      "kind": "image",
+      "byteLength": 9357
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn.png",
+      "key": "1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn_b916a309fd",
+      "relativePath": "assets/textures/1797475720512-qjckax5eb4l-1797354901675-dd7movq7goi-Opening-scene-layer-06-Ornament-French-horn_b916a309fd.png",
+      "kind": "image",
+      "byteLength": 12080
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum.png",
+      "key": "1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum_9a12131f91",
+      "relativePath": "assets/textures/1797475760107-z1i9j4nw0o-1797354901893-jz8e8ymsxu-Opening-scene-layer-07-Ornament-drum_9a12131f91.png",
+      "kind": "image",
+      "byteLength": 10605
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone.png",
+      "key": "1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone_57c1ffa7f5",
+      "relativePath": "assets/textures/1797475720541-wkfi4wry3us-1797354902116-y8xc6oipca-Opening-scene-layer-08-Ornament-xylophone_57c1ffa7f5.png",
+      "kind": "image",
+      "byteLength": 13052
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts.png",
+      "key": "1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts_57a3b6bc84",
+      "relativePath": "assets/textures/1797475862742-51texxiyewo-1797354902333-8c7wfx3z2t4-Opening-scene-layer-09-Gifts_57a3b6bc84.png",
+      "kind": "image",
+      "byteLength": 76216
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani.png",
+      "key": "1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani_ab9d90743a",
+      "relativePath": "assets/textures/1797475864023-ifk0svwghps-1797354902588-ewmqe6igvcr-Opening-scene-layer-10-Lani_ab9d90743a.png",
+      "kind": "image",
+      "byteLength": 96981
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre.png",
+      "key": "1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre_6edda4f052",
+      "relativePath": "assets/textures/1797475782058-f37va8oqpta-1797354902829-gtibqarvgc-Opening-scene-layer-11-Ambre_6edda4f052.png",
+      "kind": "image",
+      "byteLength": 117380
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer.png",
+      "key": "1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer_db277b0b11",
+      "relativePath": "assets/textures/1797475725941-6mw0xkvsqor-1797366384949-8f1gsl9yaqh-marlo_stand_layer_db277b0b11.png",
+      "kind": "image",
+      "byteLength": 68774
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka.png",
+      "key": "1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka_6f762ad749",
+      "relativePath": "assets/textures/1797475863030-k1n8yl83kn-1797354903557-boedtp5mhsm-Opening-scene-layer-14-Moka_6f762ad749.png",
+      "kind": "image",
+      "byteLength": 25385
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu.png",
+      "key": "1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu_9fbf6f0565",
+      "relativePath": "assets/textures/1797475863753-8lurbpc3ez7-1797354903834-z3x6kdz06l-Opening-scene-layer-15-Manu_9fbf6f0565.png",
+      "kind": "image",
+      "byteLength": 146431
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7.mp4",
+      "key": "1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7_9793ff7628",
+      "relativePath": "assets/binary/1797475777489-egznnqajjd9-1797469851629-lm1ef5fjct-manu_idle_v7_9793ff7628.mp4",
+      "kind": "binary",
+      "byteLength": 2048708
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8.mp4",
+      "key": "1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8_11cf61e246",
+      "relativePath": "assets/binary/1797475808801-2uhds9ok4hn-1797469850619-h8uq2fl2s-manu_sing_v8_11cf61e246.mp4",
+      "kind": "binary",
+      "byteLength": 2448303
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre.mp4",
+      "key": "1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre_84038165bc",
+      "relativePath": "assets/binary/1797475777713-jdpw6e8aj0s-1797469858164-bzcmycbv1z-idle_ambre_84038165bc.mp4",
+      "kind": "binary",
+      "byteLength": 1759839
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing.mp4",
+      "key": "1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing_1cf0b76c3e",
+      "relativePath": "assets/binary/1797475802708-eu87x83rnl-1797469856192-znt5m8zntk-m_ambre_sing_1cf0b76c3e.mp4",
+      "kind": "binary",
+      "byteLength": 2082542
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani.mp4",
+      "key": "1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani_29a6c5e83c",
+      "relativePath": "assets/binary/1797475774412-ne3eam1xrh-1797469859149-x19w9kif0as-idle_lani_29a6c5e83c.mp4",
+      "kind": "binary",
+      "byteLength": 1190698
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4.mp4",
+      "key": "1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4_baa45f8d06",
+      "relativePath": "assets/binary/1797475774028-zmjpkl5ggja-1797469855321-kyds2jeu5uo-lani_sing_v4_baa45f8d06.mp4",
+      "kind": "binary",
+      "byteLength": 1438070
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo.mp4",
+      "key": "1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo_17696caf5a",
+      "relativePath": "assets/binary/1797475802190-ypw6fbbu00k-1797469859872-e04xfc5iz67-idle_marlo_17696caf5a.mp4",
+      "kind": "binary",
+      "byteLength": 1017417
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing.mp4",
+      "key": "1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing_dcfd7e4203",
+      "relativePath": "assets/binary/1797475816896-qc59dbnjan-1797469857138-9i321e0hll8-m_marlo_sing_dcfd7e4203.mp4",
+      "kind": "binary",
+      "byteLength": 1743945
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress.mp4",
+      "key": "1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress_8b270e880e",
+      "relativePath": "assets/binary/1797477402361-goy76de8dac-Game_clip__Moka_idle__stacked_alpha_-compress_8b270e880e.mp4",
+      "kind": "binary",
+      "byteLength": 530193
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress.mp4",
+      "key": "1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress_3f47810737",
+      "relativePath": "assets/binary/1797477404024-m9opfkzx1sl-Game_clip__Moka_bark__stacked_alpha_-compress_3f47810737.mp4",
+      "kind": "binary",
+      "byteLength": 311505
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress.mp4",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress.mp4",
+      "key": "1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress_a022d1d6fd",
+      "relativePath": "assets/binary/1797477405517-ea7dpf0f6du-Game_clip__Moka_howl__stacked_alpha_-compress_a022d1d6fd.mp4",
+      "kind": "binary",
+      "byteLength": 250102
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing.wav",
+      "key": "1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing_8356d6263f",
+      "relativePath": "assets/audio/1797475726435-3uvnm3yc9u6-1797356429502-kej4tde5lqa-game-backing_8356d6263f.wav",
+      "kind": "audio",
+      "byteLength": 2309314
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu.wav",
+      "key": "1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu_7f51aa5ad5",
+      "relativePath": "assets/audio/1797475727463-g07jrn28fwr-1797356430567-d4r4844kxwb-game-manu_7f51aa5ad5.wav",
+      "kind": "audio",
+      "byteLength": 1154662
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre.wav",
+      "key": "1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre_ca4ffc83a1",
+      "relativePath": "assets/audio/1797475727494-bcn8r8c9mps-1797356431188-obem7bhzzaj-game-ambre_ca4ffc83a1.wav",
+      "kind": "audio",
+      "byteLength": 1154662
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani.wav",
+      "key": "1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani_7463fec22d",
+      "relativePath": "assets/audio/1797475726737-aeyd4511b58-1797356431768-x2lg4aylten-game-lani_7463fec22d.wav",
+      "kind": "audio",
+      "byteLength": 1154662
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo.wav",
+      "key": "1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo_d680695c4a",
+      "relativePath": "assets/audio/1797475727533-161rdkygtxq-1797356432370-6tgdyao04je-game-marlo_d680695c4a.wav",
+      "kind": "audio",
+      "byteLength": 1154662
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1.wav",
+      "key": "1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1_4f627c8636",
+      "relativePath": "assets/audio/1797475727126-k3ja19f994s-1797356432932-t5j2bye5r2f-game-moka_bark1_4f627c8636.wav",
+      "kind": "audio",
+      "byteLength": 101508
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2.wav",
+      "key": "1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2_7d8db28d73",
+      "relativePath": "assets/audio/1797475728301-fdudtho16j5-1797356433190-rvro47nb1s-game-moka_bark2_7d8db28d73.wav",
+      "kind": "audio",
+      "byteLength": 101508
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl.wav",
+      "key": "1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl_846a4a996e",
+      "relativePath": "assets/audio/1797475729109-itdb72odlp-1797356433454-nrxjb7gar68-game-moka_howl_846a4a996e.wav",
+      "kind": "audio",
+      "byteLength": 326418
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum.wav",
+      "key": "1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum_9e7ac2b82d",
+      "relativePath": "assets/audio/1797475728880-mqlh5kde4k-1797356433764-zdqvn7pi5l-game-orn_drum_9e7ac2b82d.wav",
+      "kind": "audio",
+      "byteLength": 130580
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn.wav",
+      "key": "1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn_5f1e591a03",
+      "relativePath": "assets/audio/1797475729112-2oxdkt6mogd-1797356434055-f0o1c8wr38-game-orn_horn_5f1e591a03.wav",
+      "kind": "audio",
+      "byteLength": 119996
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet.wav",
+      "key": "1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet_201d387cd6",
+      "relativePath": "assets/audio/1797475729222-kkmqmjukema-1797356434342-pvrpo9seclo-game-orn_trumpet_201d387cd6.wav",
+      "kind": "audio",
+      "byteLength": 52082
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin.wav",
+      "key": "1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin_6d2b57f928",
+      "relativePath": "assets/audio/1797475729730-bx82fco9jol-1797356434603-gkxwzvb8vu5-game-orn_violin_6d2b57f928.wav",
+      "kind": "audio",
+      "byteLength": 130580
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone.wav",
+      "key": "1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone_50fde07789",
+      "relativePath": "assets/audio/1797475729742-hgcbo3te30i-1797356434861-yemelf4c7wj-game-orn_xylophone_50fde07789.wav",
+      "kind": "audio",
+      "byteLength": 130580
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1.wav",
+      "key": "1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1_807d6fd46a",
+      "relativePath": "assets/audio/1797475871847-4ai8cwtw0o8-1797448599285-sc9ayrutld-glass_1_807d6fd46a.wav",
+      "kind": "audio",
+      "byteLength": 26504
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2.wav",
+      "key": "1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2_220b3d5b00",
+      "relativePath": "assets/audio/1797475871839-7nli4jk3bnk-1797448599862-t9b6bb23i7-glass_2_220b3d5b00.wav",
+      "kind": "audio",
+      "byteLength": 30032
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3.wav",
+      "key": "1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3_c94c144248",
+      "relativePath": "assets/audio/1797475870143-uw5typu02bg-1797448600269-fega58t9r6j-glass_3_c94c144248.wav",
+      "kind": "audio",
+      "byteLength": 23670
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1.wav",
+      "key": "1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1_2bd5ba594a",
+      "relativePath": "assets/audio/1797475871811-uqmqr3y8da-1797448600598-7t75tw31gaq-present_1_2bd5ba594a.wav",
+      "kind": "audio",
+      "byteLength": 37088
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2.wav",
+      "key": "1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2_f4e4ed7e68",
+      "relativePath": "assets/audio/1797475870840-wutyfnmuglh-1797448600978-yvdadn0y56-present_2_f4e4ed7e68.wav",
+      "kind": "audio",
+      "byteLength": 37088
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3.wav",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3.wav",
+      "key": "1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3_505b853550",
+      "relativePath": "assets/audio/1797475870959-gx25g6mqqsl-1797448601378-iief28ymmz-present_3_505b853550.wav",
+      "kind": "audio",
+      "byteLength": 37088
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl.png",
+      "key": "1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl_0c0b4f9998",
+      "relativePath": "assets/textures/1797475702417-8neiaw0n0la-1797449134067-eyts22b3euh-corner_tl_0c0b4f9998.png",
+      "kind": "image",
+      "byteLength": 454184
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top.png",
+      "key": "1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top_26c30861d9",
+      "relativePath": "assets/textures/1797475702221-ycb25xn9l2k-1797449134574-ba4fspko4yq-edge_top_26c30861d9.png",
+      "kind": "image",
+      "byteLength": 447916
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2.png",
+      "key": "1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2_11518719a7",
+      "relativePath": "assets/textures/1797475872799-5jfhi658c6h-1797458307550-lle74iv8gqe-gold_corner_tl_v2_11518719a7.png",
+      "kind": "image",
+      "byteLength": 17396
+    },
+    {
+      "ref": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2.png",
+      "normalizedRef": "projects/fa5db58c-fba6-46f6-b010-b18e2e3f4b85/1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2.png",
+      "key": "1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2_a0b807741a",
+      "relativePath": "assets/textures/1797475872794-fri2rfq038-1797458307970-6o30yk4vnk7-gold_edge_top_v2_a0b807741a.png",
+      "kind": "image",
+      "byteLength": 8937
+    }
+  ]
+}

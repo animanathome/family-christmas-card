@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "authored": true,
+  "renderer": "babylon",
+  "testDevices": [
+    "pixel-7",
+    "galaxy-s22",
+    "iphone-15",
+    "iphone-13",
+    "ipad-9th",
+    "ipad-air-6",
+    "ipad-10th"
+  ],
+  "deviceTesting": true,
+  "bundleSourceFingerprint": "db5ab489365a7bc8a94dc677984f9f04a0541a42dbb4ad0fa9756d12c4ff12ea",
+  "bundlePlaybackSourceFingerprint": "49778799c3db0239976b7387dea2eb0354ed0c6e27d91d0a6f7a50e41e755c8e"
+}

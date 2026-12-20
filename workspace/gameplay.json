@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "handlers": [],
+  "parameters": {
+    "editMode": {
+      "type": "boolean",
+      "default": false,
+      "description": "Turn on edit mode: shows the edit options (move, scale, flip, camera, frames, grid). There is no Edit button in the viewport, so players cannot edit by accident."
+    }
+  },
+  "values": {
+    "editMode": false
+  }
+}
